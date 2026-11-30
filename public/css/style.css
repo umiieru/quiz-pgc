@@ -1,0 +1,194 @@
+h1 {
+    color: white;
+    font-family: GiestPixel;
+    text-align: center;
+    margin-top: 1em;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+h2 {
+    color: white;
+    font-family: GiestPixel;
+    text-align: center;
+    padding: 0;
+    font-size: 2em;
+    font-weight: 100;
+}
+
+.fotos_main {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.fotos_main img {
+    aspect-ratio: 1 / 1;
+    width: 25%;
+    height: 25%;
+    margin: 1em;
+    border: 3px solid #ffffff;
+}
+
+button {
+    display: block;
+    margin: 1em auto;
+    font-family: Gothic16;
+    width: 14em;
+    height: 4em;
+    border-radius: 5%;
+    border: 3px solid #8edbff;
+    background: #00aeff;
+    color: white;
+    font-size: 1em;
+}
+
+button:hover {
+    transition: ease-in 0.2s;
+    filter: brightness(1.2);
+}
+
+#footer {
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family: GiestPixel;
+    font-size: 1em;
+    font-weight: 100;
+}
+
+.oculto {
+    display: none;
+}
+
+.pregunta {
+    color: white;
+    font-family: GiestPixel;
+    text-align: center;
+    margin-top: 1em;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+.opcion {
+    color: white;
+    font-family: GiestPixel;
+    text-align: center;
+    margin-top: 1em;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+.screen {
+    display: none;
+}
+
+.screen.activa {
+    display: block;
+    animation: hola 0.4s ease-in;
+    transition: ease-in 0.5;
+}
+
+@keyframes hola {
+    from {
+        opacity: 0;
+        transform: translateY(1rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.ganador {
+    color: white;
+    font-family: GiestPixel;
+    text-align: center;
+    margin-top: 1em;
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+.resultado_img {
+    display: block;
+    aspect-ratio: 1 / 1;
+    width: 25%;
+    height: 25%;
+    margin: 1em auto auto auto;
+    border: 3px solid #ffffff;
+    justify-content: center;
+    align-items: center;
+}
+
+#resultados {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#resultados p {
+    margin: 0 auto auto auto;
+    max-width: 40em;
+    color: white;
+    font-family: GiestPixel;
+    text-align: center;
+    justify-content: center;
+    margin-top: 1em;
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+.boton-compartir {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3em;
+    height: 0em;
+    margin: 1em auto;
+    padding: 1.2em 0;
+    border-radius: 5%;
+    border: 3px solid #8edbff;
+    background: #00aeff;
+    color: white;
+}
+
+.boton-compartir svg {
+    width: 1.5em;
+    height: 1.5em;
+}
+
+.boton-compartir:hover {
+    filter: brightness(1.2);
+}
+
+#quiz button {
+    display: block;
+    margin: 1em auto;
+    font-family: GiestPixel;
+    width: 25em;
+    height: 3em;
+    border-radius: 5px;
+    border: 3px solid #8edbff;
+    background: #00aeff;
+    color: white;
+    font-size: 1em;
+}
+
+#quiz #restart {
+    margin: 3em auto;
+    width: 10em;
+    height: 3em;
+    font-weight: 900;
+}
+
+#quiz img {
+    display: block;
+    aspect-ratio: 1 / 1;
+    width: 25%;
+    height: 25%;
+    margin: 1em auto auto auto;
+    border: 3px solid #ffffff;
+    justify-content: center;
+    align-items: center;
+}

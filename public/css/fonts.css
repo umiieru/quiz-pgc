@@ -1,0 +1,14 @@
+@font-face {
+  font-family: 'Jersey10';
+  src: url('../media/fonts/Jersey10.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Gothic16';
+  src: url('../media/fonts/Gothic16.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'GiestPixel';
+  src: url('../media/fonts/GiestPixel.ttf') format('truetype');
+}

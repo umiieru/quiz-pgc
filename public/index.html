@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+
+
+<head>
+    <!-- Meta properties -->
+    <meta property="og:title" content="¿Eres un conejo, un perro o un gato?" />
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="Entra a este quiz para ver si eres un conejo, un perro o un gato !" />
+    <meta property="og:image" content="media/meta_property/image.jpg" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Links -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/body.css">
+    <link rel="icon" href="media/meta_property/ref_logo.png" type="media/ref">
+    <!-- Titulo -->
+    <title>¿Eres un conejo, perro o gato?</title>
+</head>
+
+<!----------------------------------------------------------------------------------------------->
+
+<body>
+    <section id="inicio" class="screen activa">
+        <div id="main">
+            <h1> ¿Eres un conejo, un perro o un gato?</h1>
+            <h2> Averigualo con este sencillo quiz !</h2>
+
+            <div class="fotos_main"> <!-- Main  -->
+
+                <img src="./media/imagenes/cat.jpg" alt="meimei">
+                <img src="./media/imagenes/dog.jpg" alt="perro">
+                <img src="./media/imagenes/bun.jpg" alt="conejo">
+
+            </div> <!-- cierra fotos_main-->
+
+            <button id="start"> Iniciar quiz </button>
+            <a href="https://umiieru.dev" target="_blank" id="footer"> Hecho con ♡ por umiieru.dev</a>
+
+        </div> <!-- cierra main -->
+    </section> <!-- cierra seccion inicio -->
+
+    <section id="quiz" class="screen">
+
+        <h1 id="pregunta"> </h1>
+        <img id="quiz_img" src="" alt="Imagen">
+        <div id="opcion"> </div>
+        <button id="restart" class="restart">Volver al inicio</button>
+
+    </section> <!-- cierra seccion quiz -->
+
+    <section id="resultados" class="screen">
+
+        <h1 id="resultado_titulo"></h1>
+        <img id="resultado_img" src="" alt="Imagen de Resultado" class="resultado_img">
+        <p id="resultado_desc"></p>
+        <button id="restart" class="restart">Volver al inicio</button>
+
+        <a id="compartir" class="boton-compartir" href="https://x.com/intent/post?text=Adivina%20que%20animal%20eres%20con%20este%20sencillo%20quiz%20!%20:)%20https://umiieru.dev/quiz-animales" target="_blank" rel="noopener" aria-label="Compartir en X">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-twitter-x" viewBox="0 0 16 16"> <path d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" /> </svg>
+        </a>
+
+    </section> <!-- cierra seccion resultado -->
+
+    <script src="./js/preguntas.js"> </script>
+</body>
+
+<!-- Final -->
+
+
+</html>
