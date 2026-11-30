@@ -89,7 +89,7 @@ const preguntas = [
         opciones: [
             { respuesta: "No tengo un plan, solo quiero fluir", animal: ['gato'] },
             { respuesta: "Mis metas a futuro", animal: ['perro'] },
-            { respuesta: "Mis personas cercanas", animal: ['conejo', 'perro'] }
+            { respuesta: "Mis personas cercanas", animal: ['conejo'] }
         ]
     },
     {
@@ -97,7 +97,7 @@ const preguntas = [
         imagen: "./media/imagenes/preguntas/10.jpg",
         opciones: [
             { respuesta: "Te dedicas a buscar algo nuevo", animal: ['perro', 'conejo'] },
-            { respuesta: "Miras él celular por horas", animal: ['perro', 'gato'] },
+            { respuesta: "Miras él celular por horas", animal: ['gato'] },
             { respuesta: "Tomas un buen descanso y duermes por horas", animal: ['conejo', 'gato'] }
         ]
     }
@@ -247,6 +247,4 @@ reiniciar.forEach(boton => {
         puntos.conejo = 0;
     });
 });
-
-/* boton d compartir*/
 
