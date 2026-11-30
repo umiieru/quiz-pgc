@@ -175,7 +175,7 @@ function resultados(ganador) {
         },
         perro: {
             titulo: '¡Eres un perro!',
-            descripcion: 'Eres alguien alegre, sociable y lleno de energía. Disfrutas pasar tiempo con las personas que quieres, te gusta sentirte acompañado y sueles demostrar tu cariño sin miedo. Siempre estas abierto a nuevas experiencias y te encanta hacer sentir bien a los demás.',
+            descripcion: 'Eres alguien alegre pero tranquilo. Disfrutas pasar tiempo con las personas que quieres, pero tambien piensas en ti mismo. Siempre estas abierto a nuevas experiencias y eres alguien casual.',
             imagen: './media/imagenes/dog.gif',
             share: 'Soy un perro 🐕 !! Checa este gran quiz:'
         },
