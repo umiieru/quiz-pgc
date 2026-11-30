@@ -86,7 +86,7 @@ button:hover {
 .screen.activa {
     display: block;
     animation: hola 0.4s ease-in;
-    transition: ease-in 0.5;
+    transition: ease-in 0.5s;
 }
 
 @keyframes hola {
@@ -139,26 +139,26 @@ button:hover {
     font-weight: 600;
 }
 
-.boton-compartir {
+.boton_share {
     display: flex;
     align-items: center;
     justify-content: center;
     width: 3em;
-    height: 0em;
-    margin: 1em auto;
-    padding: 1.2em 0;
+    height: 3em;
+    margin: 0.5em auto;
+    padding: 0;
     border-radius: 5%;
     border: 3px solid #8edbff;
     background: #00aeff;
     color: white;
 }
-
-.boton-compartir svg {
+.boton_share svg {
     width: 1.5em;
     height: 1.5em;
+    display: block;
 }
 
-.boton-compartir:hover {
+.boton_share:hover {
     filter: brightness(1.2);
 }
 
@@ -180,6 +180,8 @@ button:hover {
     width: 10em;
     height: 3em;
     font-weight: 900;
+    align-items: center;
+    justify-content: center;
 }
 
 #quiz img {

@@ -170,17 +170,20 @@ function resultados(ganador) {
         gato: {
             titulo: '¡Eres un gato!',
             descripcion: 'Eres alguien independiente, curioso, energetico, tranquilo y aveces cariñoso. Te gusta explorar tus alrededores, salir a nuevos lugares y descansar muy bien.',
-            imagen: './media/imagenes/cat.gif'
+            imagen: './media/imagenes/cat.gif',
+            share: 'Soy un gato 🐈 !! Checa este gran quiz:'
         },
         perro: {
             titulo: '¡Eres un perro!',
             descripcion: 'Eres alguien alegre, sociable y lleno de energía. Disfrutas pasar tiempo con las personas que quieres, te gusta sentirte acompañado y sueles demostrar tu cariño sin miedo. Siempre estas abierto a nuevas experiencias y te encanta hacer sentir bien a los demás.',
-            imagen: './media/imagenes/dog.gif'
+            imagen: './media/imagenes/dog.gif',
+            share: 'Soy un perro 🐕 !! Checa este gran quiz:'
         },
         conejo: {
             titulo: '¡Eres un conejo!',
             descripcion: 'Eres alguien tranquilo, sociable y sensible. Disfrutas mucho de la compañía de los demás, prefieres no tener conflictos y siempre quieres tener un ambiente donde puedas estar tranquilo.',
-            imagen: './media/imagenes/bunny.gif'
+            imagen: './media/imagenes/bunny.gif',
+            share: 'Soy un conejoo 🐇 !! Checa este gran quiz:'
         }
     };
 
@@ -192,9 +195,29 @@ function resultados(ganador) {
     const img = document.getElementById('resultado_img');
     img.src = datos.imagen;
     img.alt = ganador;
-}
 
-/* pantalla final ! */
+    const url = 'https://quiz.umiieru.dev/'
+    const mensaje = datos.share + ' ' + url;
+    console.log('mensaje:', mensaje);
+
+    document.getElementById('share').onclick = async function () {
+        if (navigator.share) {
+            try {
+                await navigator.share({ text: mensaje });
+            } catch (e) { }
+        } else {
+            try {
+                await navigator.clipboard.writeText(mensaje);
+                this.textContent = 'copiado';
+            } catch (e) {
+                this.textContent = 'no se pudo copiar';
+            }
+        }
+    };
+};
+
+
+/* responder ya y q te mande al final */
 
 function responder(animales) {
     animales.forEach(animal => {
@@ -224,4 +247,6 @@ reiniciar.forEach(boton => {
         puntos.conejo = 0;
     });
 });
+
+/* boton d compartir*/
 
